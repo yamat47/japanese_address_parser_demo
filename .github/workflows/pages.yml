@@ -1,6 +1,11 @@
 name: Pages
 on:
+  # A merge into main publishes the page.
   push:
+    branches: [main]
+  # The required check `build` comes from here. A run started by hand on the
+  # branch of a pull request does not count as that check.
+  pull_request:
   workflow_dispatch:
 
 permissions:

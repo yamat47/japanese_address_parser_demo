@@ -1,5 +1,11 @@
 name: Lint
-on: push
+# Not every push: a branch pushed with the workflow token, as the update-skills
+# branch is, starts no run on a push, and its pull request would wait for the
+# required check for ever.
+on:
+  push:
+    branches: [main]
+  pull_request:
 
 permissions:
   contents: read
