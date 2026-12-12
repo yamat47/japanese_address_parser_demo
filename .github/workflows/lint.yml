@@ -1,7 +1,7 @@
 name: Lint
-# Not every push: a branch pushed with the workflow token, as the update-skills
-# branch is, starts no run on a push, and its pull request would wait for the
-# required check for ever.
+# On pull requests, because a branch pushed with the workflow token, as the
+# update-skills branch is, starts no run on a push and would go unlinted. On a
+# push to main only, so that a branch with a pull request is not linted twice.
 on:
   push:
     branches: [main]
