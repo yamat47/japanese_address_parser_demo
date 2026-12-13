@@ -19,6 +19,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # bundle install installs exactly Gemfile.lock and stops if the Gemfile
+      # no longer matches it, so the page embeds the gems that were reviewed.
+      BUNDLE_FROZEN: "true"
     steps:
       - uses: yamat47/github-toolkit/actions/checkout@main
         with:
