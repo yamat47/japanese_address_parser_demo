@@ -1,8 +1,8 @@
 // ruby.wasm のバージョン。ページの中で動く Ruby のバージョンもここで決まる。
 // TODO: ruby.wasm と Leaflet のバージョンは Dependabot の対象外なので、手で更新する必要がある。
-const RUBY_WASM_VERSION = "2.10.1";
+const RUBY_WASM_VERSION = "2.11.1";
 const RUBY_VM_URL = `https://cdn.jsdelivr.net/npm/@ruby/wasm-wasi@${RUBY_WASM_VERSION}/dist/browser/+esm`;
-const RUBY_WASM_URL = `https://cdn.jsdelivr.net/npm/@ruby/4.0-wasm-wasi@${RUBY_WASM_VERSION}/dist/ruby+stdlib.wasm`;
+const RUBY_WASM_URL = `https://cdn.jsdelivr.net/npm/@ruby/4.1-wasm-wasi@${RUBY_WASM_VERSION}/dist/ruby+stdlib.wasm`;
 
 const LEAFLET_URL = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4";
 const LEAFLET_ASSETS = {
